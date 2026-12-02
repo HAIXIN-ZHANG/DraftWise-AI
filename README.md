@@ -1,8 +1,8 @@
 # DraftWise AI
 
-DraftWise AI is a privacy-conscious writing refinement API designed for macOS and iOS Shortcuts.
+I retired DraftWise AI from my daily writing workflow. I now use [SkillDock · Polish](https://github.com/HAIXIN-ZHANG/codex-extensions-lab/blob/main/skills/skilldock-polish/SKILL.md) to edit drafts, preserve technical terms and adjust tone for the reader.
 
-It exposes a small authenticated HTTP API for polishing clipboard text, supports style and quality presets, handles embedded user notes, avoids storing requests, and uses the OpenAI Responses API with short-lived in-memory caching.
+This repository preserves the original macOS and iOS Shortcuts integration. A Shortcut sent clipboard text to an authenticated HTTP endpoint and returned the edited draft. The API supported style presets, embedded editing notes and short-lived in-memory caching.
 
 ## Features
 
