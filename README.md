@@ -1,10 +1,12 @@
 # DraftWise AI
 
-I retired DraftWise AI from my daily writing workflow. I now use [SkillDock · Polish](https://github.com/HAIXIN-ZHANG/codex-extensions-lab/blob/main/skills/skilldock-polish/SKILL.md) to edit drafts, preserve technical terms and adjust tone for the reader.
+**Retired · 2026-12-03.** Apple’s built-in writing tools and a chat window cover my everyday editing needs. [SkillDock · Polish](https://github.com/HAIXIN-ZHANG/codex-extensions-lab/blob/main/skills/skilldock-polish/SKILL.md) remains available for repeatable editing preferences.
+
+Keep the source and setup notes as a reference for the Shortcuts integration. No standalone relaunch, new plugin or API deployment is planned. Reopen only if a recurring editing task cannot be handled by existing tools. Property enquiries belong in the buyer workflow and do not depend on this service.
 
 This repository preserves the original macOS and iOS Shortcuts integration. A Shortcut sent clipboard text to an authenticated HTTP endpoint and returned the edited draft. The API supported style presets, embedded editing notes and short-lived in-memory caching.
 
-## Features
+## Original features
 
 - Authenticated `/polish` endpoint for Mac and iPhone Shortcuts.
 - OpenAI Responses API integration with `store: false`.
